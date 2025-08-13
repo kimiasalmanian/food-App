@@ -9,7 +9,7 @@ function Layout({ children }) {
         <Link href="/">BotoFood</Link>
     </div>
     <div className={styles.right}>
-        <Link href="/meneu">Meneu</Link>
+        <Link href="/menu">Menu</Link>
         <Link href="/categories">Categories</Link>
     </div>
    </header>
